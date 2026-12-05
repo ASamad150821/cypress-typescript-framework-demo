@@ -1,0 +1,8 @@
+{
+  "_note": "PUBLIC demo credentials published on https://www.saucedemo.com for practice. Not real accounts or secrets.",
+  "password": "secret_sauce",
+  "standard": "standard_user",
+  "lockedOut": "locked_out_user",
+  "problem": "problem_user",
+  "invalid": { "username": "not_a_user", "password": "wrong_password" }
+}

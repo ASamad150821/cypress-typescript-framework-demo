@@ -1,0 +1,5 @@
+{
+  "backpack": { "name": "Sauce Labs Backpack", "id": "sauce-labs-backpack", "price": 29.99 },
+  "bikeLight": { "name": "Sauce Labs Bike Light", "id": "sauce-labs-bike-light", "price": 9.99 },
+  "onesie": { "name": "Sauce Labs Onesie", "id": "sauce-labs-onesie", "price": 7.99 }
+}

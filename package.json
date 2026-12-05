@@ -1,0 +1,28 @@
+{
+  "name": "cypress-typescript-framework-demo",
+  "version": "1.0.0",
+  "description": "Cypress + TypeScript end-to-end test framework demo (page objects, tags, mochawesome report, CI) against saucedemo.com",
+  "private": true,
+  "license": "MIT",
+  "author": "Mohammed Samad",
+  "scripts": {
+    "open": "cypress open",
+    "clean": "rimraf cypress/reports cypress/screenshots",
+    "test": "npm run clean && cypress run",
+    "test:smoke": "npm run clean && cypress run --expose grepTags=@smoke,grepFilterSpecs=true",
+    "test:regression": "npm run clean && cypress run --expose grepTags=@regression,grepFilterSpecs=true",
+    "typecheck": "tsc --noEmit",
+    "report:merge": "mochawesome-merge \"cypress/reports/json/*.json\" > cypress/reports/merged.json",
+    "report:html": "marge cypress/reports/merged.json --reportDir cypress/reports/html --reportFilename report --inline",
+    "report": "npm run report:merge && npm run report:html"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^7.0.0",
+    "cypress": "^15.21.2",
+    "mochawesome": "^8.1.1",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2",
+    "rimraf": "^6.1.4",
+    "typescript": "^5.9.3"
+  }
+}
